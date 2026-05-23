@@ -1,0 +1,26 @@
+# k6 output & reports
+*.html
+*.json
+summary.json
+report/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (if tooling is added later)
+node_modules/
